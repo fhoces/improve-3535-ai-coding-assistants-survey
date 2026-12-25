@@ -1,0 +1,11 @@
+activity	pair	ours	p_value	agrees with the table
+features	enjoy/delegate	-0.0389	0.4	yes
+features	easy/delegate	0.1236	0.0066	yes
+tests	enjoy/delegate	-0.2393	1.1e-07	yes
+tests	easy/delegate	-0.0792	0.083	yes
+bugs	enjoy/delegate	-0.1971	1.3e-05	yes
+bugs	easy/delegate	-0.0768	0.092	yes
+refactoring	enjoy/delegate	-0.1350	0.003	yes
+refactoring	easy/delegate	0.0918	0.044	yes
+artifacts	enjoy/delegate	-0.3224	4.3e-13	yes
+artifacts	easy/delegate	0.0125	0.78	yes

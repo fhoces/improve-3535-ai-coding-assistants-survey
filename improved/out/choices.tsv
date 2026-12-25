@@ -1,0 +1,9 @@
+choice	option chosen	place in the paper	why, and what it changes
+Denominator of Figure 4	all 481 respondents, also those who use no AI tool	Figure 4, page 15; text on page 16	the text says "24.7% of all participants"
+What counts as a tick	a cell that is not empty	Figure 4, page 15; pages 8 and 15	the export writes the option in the cell when it is ticked; every respondent has at least one tick in each activity, so an empty cell is never an unanswered question
+Bar "Other"	the tick box, not the text written in	Figure 4, page 15	for bug triaging the two differ (5 ticks, 3 texts); the figure prints 1.0, which is 5 of 481
+None of the above ticked together with a stage	counted in both bars	not stated	no respondent did this, so it changes nothing
+Rounding	ordinary, half up, from the exact share	not stated	three printed values (one in Figure 4, two in Figure 1) read 1.3 where 6 of 481 is 1.247
+Use of a tool	occasionally or regularly, any of the 12 listed tools	page 11	written-in tools are not counted
+Parts of Figure 3 with no printed number	printed numbers go in order to our largest parts	Figure 3, page 13	six small parts have no number and are listed as not printed
+Ties in the correlations	average ranks, all respondents	Table 1, page 14	the usual Spearman coefficient
