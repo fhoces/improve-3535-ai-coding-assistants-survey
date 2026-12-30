@@ -5,8 +5,8 @@
 | Study | Using AI-Based Coding Assistants in Practice: State of Affairs, Perceptions, and Ways Forward |
 | Authors | Agnia Sergeyuk, Yaroslav Golubev, Timofey Bryksin, Iftekhar Ahmed, 2025 (Information and Software Technology) |
 | Version used | arXiv version 2, November 2024, https://arxiv.org/abs/2406.07765v2 |
-| Census score before | 4 of 7: code not published |
-| Census score after | 7 of 7: our own code goes from the raw answers of the respondents, as posted, to the main output, which matches; mark "our code" |
+| Census score before | 3 of 6: code not published |
+| Census score after | 6 of 6: our own code goes from the raw answers of the respondents, as posted, to the main output, which matches; mark "our code" |
 | Date | 25 December 2026 |
 | Done by | Claude Opus 5.6, under the census project's improvement protocol |
 | Cost | 2.44 dollars at API list prices: 1.49 for the searches, the code and its checks and 0.95 for the second check and this repository |
